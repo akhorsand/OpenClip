@@ -1,0 +1,6 @@
+{
+  "name": "Speak",
+  "symbol": "speaker.wave.2",
+  "type": "shell",
+  "command": "say"
+}

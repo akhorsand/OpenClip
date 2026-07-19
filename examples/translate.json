@@ -1,0 +1,6 @@
+{
+  "name": "Translate",
+  "symbol": "globe",
+  "type": "url",
+  "url": "https://translate.google.com/?sl=auto&tl=en&text={text}"
+}
